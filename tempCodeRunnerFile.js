@@ -1,0 +1,1 @@
+https://api.edamam.com/search?q=${query}&app_id=${APP_ID}&app_key=${APP_KEY}&to=10
